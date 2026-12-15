@@ -1,0 +1,7 @@
+cluster,count,pct_of_learners,courses_active,days_active_last_30,sessions_per_week,avg_session_minutes,longest_streak_days,lessons_completed_90d,xp_earned_90d,share_sessions_weekend,share_sessions_morning,leaderboard_weeks_joined,share_lessons_new_content,days_since_last_active,super_pct,notifications_on_pct
+Morning Habit Builders,1659,27.65,1.0,26.0,8.4,6.5,199.0,243.0,4327.0,0.3,0.63,2.0,0.56,1.0,25.0,76.6
+Casual Drifters,1629,27.15,1.0,5.0,1.2,5.0,3.0,19.0,640.0,0.4,0.4,0.0,0.64,10.0,7.4,34.3
+Weekend Bingers,937,15.62,1.0,8.0,2.6,45.8,5.0,101.0,2218.0,0.82,0.23,1.0,0.68,3.0,8.2,76.6
+Competitive Power Learners,877,14.62,1.0,25.0,13.6,18.65,110.0,684.0,13039.0,0.33,0.36,10.0,0.47,1.0,41.4,72.5
+Pre-Trip Crammers,867,14.45,1.0,3.0,2.4,33.95,11.0,228.0,4296.0,0.32,0.36,2.0,0.87,30.0,8.5,73.0
+Anomalous / Bot-Like Accounts,31,0.52,1.0,11.0,155.6,1.5,13.0,5861.0,114431.0,0.48,0.36,1.0,0.67,4.0,9.7,64.5

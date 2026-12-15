@@ -1,0 +1,5 @@
+method,silhouette,calinski_harabasz,davies_bouldin,ari_vs_kmeans
+K-Means (k=5),0.2321,1779.6,1.548,1.0
+Ward Hierarchical (k=5),0.218,1674.9,1.589,0.8412
+GMM Tied Covariance (k=5),0.2325,1760.0,1.529,0.9196
+GMM Full Covariance (k=5),0.1589,1457.3,2.6,0.7121
